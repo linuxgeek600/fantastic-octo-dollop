@@ -25,7 +25,6 @@ dnf5 config-manager enable terra
 dnf5 install -y \
 	kitty \
 	eza \
-	lazygit \
 	easyeffects \
 	hyprland \
 	quickshell \
