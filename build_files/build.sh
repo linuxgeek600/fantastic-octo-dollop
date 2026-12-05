@@ -46,7 +46,7 @@ dnf5 install -y \
 	audacity \
 	helium-browser-bin \
 	niri \
-	xwayland-satalite \
+	xwayland-satellite \
 	
 
 # Romve unwanted packages.
