@@ -14,7 +14,7 @@ cp -avf "/ctx/system_files"/. /
 
 
 # Enable all repos.
-dnf5 -y copr enable duxlabs/dms
+dnf5 -y copr enable duxlabs/dms-git
 dnf5 -y copr enable whelanh/omarchy
 dnf5 -y copr enable duxlabs/dux-repo
 dnf5 -y copr enable gerelef/BeamMP-Launcher
@@ -45,6 +45,9 @@ dnf5 install -y \
 	qtengine \
 	audacity \
 	helium-browser-bin \
+	niri \
+	xwayland-satalite \
+	
 
 # Romve unwanted packages.
 dnf5 remove -y \
