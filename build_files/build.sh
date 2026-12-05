@@ -49,12 +49,8 @@ dnf5 install -y \
 	xwayland-satellite \
 	
 
-# Romve unwanted packages.
-dnf5 remove -y \
-	qt6ct \
-
 # Disable repos so they don't end up enabled on the final image:
-dnf5 -y copr disable duxlabs/dms
+dnf5 -y copr disable duxlabs/dms-git
 dnf5 -y copr disable duxlabs/dux-repo
 dnf5 -y copr disable gerelef/BeamMP-Launcher
 dnf5 -y copr disable whelanh/omarchy
