@@ -25,7 +25,6 @@ dnf5 config-manager enable terra
 dnf5 install -y \
 	kitty \
 	eza \
-	easyeffects \
 	hyprland \
 	quickshell \
 	hyprland-guiutils \
@@ -39,8 +38,6 @@ dnf5 install -y \
 	darkly \
 	zen-browser \
 	hyprmod \
-	lsp-plugins-lv2 \
-	calf \
 	dms \
 	qtengine \
 	audacity \
