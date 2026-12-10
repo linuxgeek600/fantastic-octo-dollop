@@ -44,6 +44,8 @@ dnf5 install -y \
 	helium-browser-bin \
 	niri \
 	xwayland-satellite \
+	inotify-tools \
+	gpu-screen-recorder \
 	
 
 # Disable repos so they don't end up enabled on the final image:
