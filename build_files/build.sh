@@ -30,7 +30,6 @@ dnf5 install -y \
 	dux-search \
 	dux-calendar \
 	dux-files \
-	BeamMP-Launcher \
 	cava \
 	qt6-qtmultimedia \
 	darkly \
