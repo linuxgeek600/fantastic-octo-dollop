@@ -15,7 +15,7 @@ cp -avf "/ctx/system_files"/. /
 
 # Enable all repos.
 dnf5 -y copr enable duxlabs/dms
-dnf5 -y copr enable whelanh/omarchy
+# dnf5 -y copr enable whelanh/omarchy
 dnf5 -y copr enable duxlabs/dux-repo
 dnf5 -y copr enable gerelef/BeamMP-Launcher
 dnf5 -y copr enable lionheartp/Hyprland
@@ -39,7 +39,7 @@ dnf5 install -y \
 	zen-browser \
 	hyprmod \
 	dms \
-	qtengine \
+	# qtengine \
 	audacity \
 	helium-browser-bin \
 	niri \
@@ -52,7 +52,7 @@ dnf5 install -y \
 dnf5 -y copr disable duxlabs/dms
 dnf5 -y copr disable duxlabs/dux-repo
 dnf5 -y copr disable gerelef/BeamMP-Launcher
-dnf5 -y copr disable whelanh/omarchy
+# dnf5 -y copr disable whelanh/omarchy
 dnf5 -y copr disable lionheartp/Hyprland
 dnf5 config-manager disable terra
 #### Example for enabling a System Unit File
