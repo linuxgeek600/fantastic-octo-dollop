@@ -24,7 +24,6 @@ dnf5 install -y \
 	kitty \
 	eza \
 	hyprland \
-	quickshell \
 	hyprland-guiutils \
 	matugen \
 	dux-search \
@@ -42,7 +41,9 @@ dnf5 install -y \
 	xwayland-satellite \
 	inotify-tools \
 	gpu-screen-recorder \
-	
+	qt6ct-kde \
+	dux-edit \
+	dux-gop \
 
 # Disable repos so they don't end up enabled on the final image:
 dnf5 -y copr disable duxlabs/dms
